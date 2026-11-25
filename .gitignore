@@ -1,6 +1,4 @@
 # Secrets / credentials
-.env
-.env.*
 !.env.example
 client_secrets.json
 token.json
@@ -25,8 +23,9 @@ concat.txt
 # OS / editor
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 
 # Runtime state
 state/
+config.bat
+node_modules
